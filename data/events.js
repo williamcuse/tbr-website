@@ -44,7 +44,7 @@ window.eventsData = [
         "name": "心意習",
         "lang": "zh-Hant",
         "source": "https://www.facebook.com/profile.php?id=100070439949826",
-        "label": "View on Facebook",
+        "label": "View on Facebook (sign-in may be required)",
         "url": "https://www.facebook.com/photo/?fbid=1170492445308743"
       }
     }
@@ -689,10 +689,6 @@ window.eventsData = [
         "url": "https://www.nature.com/articles/d42473-024-00225-w"
       },
       {
-        "label": "CUHK news archive",
-        "url": "https://bdda.cuhk.edu.hk/news-1"
-      },
-      {
         "url": "../research.html#screening",
         "label": "How AI analyses conversation"
       }
@@ -1066,7 +1062,7 @@ window.eventsData = [
     "links": [
       {
         "label": "Watch the talk",
-        "url": "https://www.bilibili.com/video/BV1qP411g7RH/"
+        "url": "https://www.bilibili.com/video/BV1qP411g7RH/?p=3"
       }
     ],
     "images": [
@@ -1425,7 +1421,7 @@ window.eventsData = [
     "links": [
       {
         "label": "View symposium programme",
-        "url": "https://online.fliphtml5.com/tzgsc/xrwu/#p=18"
+        "url": "https://online.fliphtml5.com/tzgsc/xrwu/#p=19"
       },
       {
         "label": "Symposium video archive",
